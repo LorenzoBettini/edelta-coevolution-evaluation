@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persons:PersonList xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:persons="https://example.org/edelta/examples/persons"
+    xsi:schemaLocation="https://example.org/edelta/examples/persons Persons.ecore">
+  <persons firstname="Ada" lastname="Rossi" age="36" friend="//@persons.1"/>
+  <persons firstname="Ben" lastname="Verdi" age="17" friend="//@persons.0"/>
+  <persons firstname="Clara" lastname="Bianchi" age="18" friend="//@persons.0"/>
+</persons:PersonList>

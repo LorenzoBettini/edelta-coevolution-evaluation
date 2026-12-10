@@ -1,0 +1,11 @@
+/target/
+/.idea/
+/.vscode/
+*.iml
+/.project
+/.classpath
+/.settings/
+__pycache__/
+/results/*
+!/results/README.md
+.DS_Store
